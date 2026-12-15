@@ -1,0 +1,4 @@
+[project]
+name = "nakih"
+version = "0.1.0"
+description = "nakih: compact git utility for merge base (python)"
